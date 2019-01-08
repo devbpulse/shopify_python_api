@@ -12,3 +12,5 @@ tags
 .python-version
 .cache
 .tox/
+config.bat
+node_modules
